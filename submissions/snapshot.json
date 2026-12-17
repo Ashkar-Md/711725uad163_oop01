@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:21:54Z",
+  "generated_at": "2026-12-17T08:22:58Z",
   "installation_id": "989a0cca-663b-4aaa-b671-2d2e24e69c69",
   "integrity_flags": [],
-  "log_head_hash": "17ad0897a4344d90e157c9ed6167c3c8c5f9a24dc82d508bc115ff3b21d98eba",
-  "log_head_seq": 38,
-  "previous_commit": "8c72bdb52c2434e69242edc8e314f538425a71c3",
-  "previous_snapshot_hash": "27abfb699416cef84e7347c1858e188750651ddd5f13476440ab72fba352d3eb",
+  "log_head_hash": "a768403a3b94020b277f68e74e0c755acf3d0159abb66201cf4f4ea859e58663",
+  "log_head_seq": 40,
+  "previous_commit": "a468eff6e504c3ddd5a0cad81f32954720316774",
+  "previous_snapshot_hash": "f10868071a034bb9347367dd1eac3b547fe10f53339b6bc0bc3731ed197f68f7",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "e65a0343-c7b2-4bac-8cc7-b5a880f56df9",
+  "snapshot_id": "37d81399-8af3-40be-afa1-0138495e9927",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -220,9 +220,12 @@
           },
           {
             "activity_id": "m2-library-step2",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-match-methods",
@@ -262,8 +265,11 @@
           },
           {
             "activity_id": "m2-safe-account",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 0
+            },
             "passed": false
           },
           {
@@ -285,7 +291,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 14,
         "best_assessment": null,
         "module_id": "m2-encapsulation"
@@ -695,7 +701,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 145
+    "xp_total": 152
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
