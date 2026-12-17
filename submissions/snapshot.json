@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:03:13Z",
+  "generated_at": "2026-12-17T09:03:42Z",
   "installation_id": "989a0cca-663b-4aaa-b671-2d2e24e69c69",
   "integrity_flags": [],
-  "log_head_hash": "d19e9cc322232d46ab8e42f54ce36cb2025958a300197ef77e620bc995416d2d",
-  "log_head_seq": 122,
-  "previous_commit": "c85c76c306cc4e9cee5cf35d1e9b2f9e374afeca",
-  "previous_snapshot_hash": "0449116a26c490ce1ef600939967cf1c8ff26ebaca8650061cd750ae3c7b6527",
+  "log_head_hash": "e8b344dc291fe14f582a0174cabba2911f4588dcf3d9c2a4e86afa48c36685ae",
+  "log_head_seq": 123,
+  "previous_commit": "5c3b9ad06ee49c089f9e8c091b0987c705e615d2",
+  "previous_snapshot_hash": "85fe24dfcaf149861e76d7440b858828ae3f0d1cb943395e30effdeba77c03fa",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7e41580b-2d50-45b6-8c76-8e6eb353da8f",
+  "snapshot_id": "16108dd0-fcfd-487d-8fc0-ddc0dc8026ed",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -748,9 +748,12 @@
           },
           {
             "activity_id": "m6-fix-default",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-library-step6",
@@ -822,13 +825,13 @@
             "passed": false
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 412
+    "xp_total": 417
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -849,6 +852,7 @@
     "work/m5-dunder-methods/m5-fix-hash.py",
     "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
-    "work/m5-dunder-methods/m5-vector.py"
+    "work/m5-dunder-methods/m5-vector.py",
+    "work/m6-advanced/m6-fix-default.py"
   ]
 }
